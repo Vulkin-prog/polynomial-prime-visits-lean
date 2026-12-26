@@ -148,3 +148,14 @@ public import PolynomialVisits.ConditionMeasure
 public import PolynomialVisits.ConditionalCells
 public import PolynomialVisits.ConditionScale
 public import PolynomialVisits.Conditioning
+public import PolynomialVisits.BlockWeight
+public import PolynomialVisits.BlockMatch
+public import PolynomialVisits.Saturation
+public import PolynomialVisits.NestedAllocation
+public import PolynomialVisits.EventWeight
+public import PolynomialVisits.MatchedLaw
+public import PolynomialVisits.SublistLaw
+public import PolynomialVisits.SampleLaw
+public import PolynomialVisits.PrimeMatching
+public import PolynomialVisits.CellDefect
+public import PolynomialVisits.SameShift
