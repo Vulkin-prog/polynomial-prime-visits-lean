@@ -260,3 +260,11 @@ public import PolynomialVisits.BlockWindow
 public import PolynomialVisits.BlockGaps
 public import PolynomialVisits.BlockLocal
 public import PolynomialVisits.BlockTransfer
+public import PolynomialVisits.BlockMass
+public import PolynomialVisits.BlockMoments
+public import PolynomialVisits.BlockEntropy
+public import PolynomialVisits.BlockRates
+public import PolynomialVisits.BlockStein
+public import PolynomialVisits.BlockDensity
+public import PolynomialVisits.BlockEstimates
+public import PolynomialVisits.BlockVariation
