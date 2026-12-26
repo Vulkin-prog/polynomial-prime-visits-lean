@@ -285,3 +285,6 @@ public import PolynomialVisits.SmallSign
 public import PolynomialVisits.ChowlaLevel
 public import PolynomialVisits.ParityIndices
 public import PolynomialVisits.ChowlaCriterion
+public import PolynomialVisits.ScalarStein
+public import PolynomialVisits.ParityMultiplier
+public import PolynomialVisits.ParityBand

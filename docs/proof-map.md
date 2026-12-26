@@ -5,17 +5,17 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Theorem 1.1 and both upper bounds of Theorem 1.2 proved for one sampled integer. Optimality and the remaining results are open |
+| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Theorem 1.1, both upper bounds of Theorem 1.2 and Corollary 1.4 proved. Optimality and Theorem 1.3 remain open |
 | 2 | A relative sieve estimate | `lem:relative` | Proved |
 | 3 | One coupling for all thresholds | `prop:couple` | All three bounds at zero tilt for one integer. Nonzero tilts open |
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
-| 5 | Independent increments above the cutoff | `lem:poisson` | Proved for one sampled integer |
+| 5 | Independent increments above the cutoff | `lem:poisson` | Proved for all independent blocks |
 | 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Both proved |
-| 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Proposition 7.1 proved. Theorem 7.2 proved for one sampled integer |
+| 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Both proved, including the estimates for mixed projections |
 | 8 | Weighted local estimates | `prop:short` | Open |
 | 9 | Returns to a prescribed level | Supporting argument | Open |
 | 10 | Joint limits for moving targets in the plane | `th:curves` | Open |
-| 11 | The sign carried by the small factors | `th:small` | Open |
+| 11 | The sign carried by the small factors | `th:small` | Theorem 11.1 proved. Further consequences tracked separately |
 
 ## Verified components
 
@@ -157,4 +157,10 @@ An open section may contain checked intermediate results. Its full statement is 
 
 `Signs.chowla_on` uses `BothParities` and `PositiveBound`. `Signs.chowla` is the full-index case. Both conclude the little-o estimate on the actual Mathlib Liouville function of `n²+1`. `Signs.positiveEvent` uses valuations above and below the real cutoff.
 
-Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. The nonzero tilts, short windows, optimality and limit laws are still open.
+### Frequency estimates in §11
+
+[ScalarStein](../PolynomialVisits/ScalarStein.lean), [ParityMultiplier](../PolynomialVisits/ParityMultiplier.lean), [ParityBand](../PolynomialVisits/ParityBand.lean).
+
+`Signs.strong_frequency` gives (steinsign) and (strongfreq). `Signs.parity_band` gives (band). The input is Theorem 7.2 on the exact integer sample with a fresh proof of the truncation boundary at zero.
+
+Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. Equations (steinsign), (strongfreq) and (band) are also proved. The nonzero tilts, short windows, optimality and limit laws are still open.
