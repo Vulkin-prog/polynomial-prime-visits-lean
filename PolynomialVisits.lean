@@ -282,3 +282,6 @@ public import PolynomialVisits.SignInterval
 public import PolynomialVisits.SignSetting
 public import PolynomialVisits.PrimeSigns
 public import PolynomialVisits.SmallSign
+public import PolynomialVisits.ChowlaLevel
+public import PolynomialVisits.ParityIndices
+public import PolynomialVisits.ChowlaCriterion

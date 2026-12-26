@@ -151,4 +151,10 @@ An open section may contain checked intermediate results. Its full statement is 
 
 `Signs.small_sign` proves (bothsigns), (profile) and (frequency) on every sufficiently large dyadic interval, for arbitrary bounded complex tests. `false` designates the positive sign. `Signs.low_add` checks the decomposition into small and large factors against Mathlib's total count with multiplicity. `Signs.full_square` treats the Möbius option.
 
-Theorem 1.1, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. The nonzero tilts, short windows, optimality and limit laws are still open.
+### Corollary 1.4
+
+[ChowlaLevel](../PolynomialVisits/ChowlaLevel.lean), [ParityIndices](../PolynomialVisits/ParityIndices.lean), [ChowlaCriterion](../PolynomialVisits/ChowlaCriterion.lean).
+
+`Signs.chowla_on` uses `BothParities` and `PositiveBound`. `Signs.chowla` is the full-index case. Both conclude the little-o estimate on the actual Mathlib Liouville function of `n²+1`. `Signs.positiveEvent` uses valuations above and below the real cutoff.
+
+Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. The nonzero tilts, short windows, optimality and limit laws are still open.
