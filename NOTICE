@@ -1,0 +1,8 @@
+Local laws for large prime factors of polynomial values
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25615310
+https://hexagonmath.org/2612.07396v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
