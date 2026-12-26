@@ -47,4 +47,8 @@ The information projection allows zero coordinates in the actual mean. Such a co
 
 The reduction handles the initial indices separately by comparison with all means equal to one. The final explicit bound is uniform over the chosen finite set of times and independent of its last index. It does not construct the coupling or supply the arithmetic moment and atom estimates.
 
-The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 is reduced to the probabilistic inputs in §§3 and 5, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## Projected remainder in §7
+
+Cauchy–Schwarz on the fibers gives the bound even for a nonadditive projection that changes at each time, provided bounds for the projected reference measure and the entire residual are known. Instead of separating the cells where one summand dominates, the proof uses |a+b|² ≤ |a|² + 2|a+b||b|. In particular there is no need to estimate the local concentration of the exceptional measure. For the residual of the paper, additivity of the projection handles translations by the columns. The scale may be an arbitrary nonnegative function in place of the particular power of time.
+
+The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 and the weighted projection estimate (weightl2) are reduced to the probabilistic inputs, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
