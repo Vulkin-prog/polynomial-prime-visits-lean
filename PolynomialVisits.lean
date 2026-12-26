@@ -200,3 +200,15 @@ public import PolynomialVisits.ArithmeticLaw
 public import PolynomialVisits.ArithmeticVariation
 public import PolynomialVisits.ArithmeticSetting
 public import PolynomialVisits.PoissonApproximation
+public import PolynomialVisits.HitTest
+public import PolynomialVisits.RepeatedHits
+public import PolynomialVisits.MomentTransfer
+public import PolynomialVisits.CoordinateMoment
+public import PolynomialVisits.CoordinateTransfer
+public import PolynomialVisits.ArithmeticMean
+public import PolynomialVisits.ArithmeticExponential
+public import PolynomialVisits.MomentVector
+public import PolynomialVisits.QuadraticTail
+public import PolynomialVisits.ArithmeticConcentration
+public import PolynomialVisits.EmpiricalDistribution
+public import PolynomialVisits.ArithmeticEntropy
