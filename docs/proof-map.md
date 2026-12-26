@@ -10,7 +10,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 3 | One coupling for all thresholds | `prop:couple` | Open |
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
 | 5 | Independent increments above the cutoff | `lem:poisson` | Open |
-| 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Open |
+| 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | 6.1 proved, 6.2 open |
 | 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Open |
 | 8 | Weighted local estimates | `prop:short` | Open |
 | 9 | Returns to a prescribed level | Supporting argument | Open |
@@ -19,6 +19,11 @@ An open section may contain checked intermediate results. Its full statement is 
 
 ## Verified components
 
+- [Generating](../PolynomialVisits/Generating.lean) identifies the recurrent polynomials with the entire series in (gen).
+- [TwoTimes](../PolynomialVisits/TwoTimes.lean) and [Counts](../PolynomialVisits/Counts.lean) prove (chcorr) for the actual Poisson marginals and independent increments.
+- [CharlierKernel](../PolynomialVisits/CharlierKernel.lean) proves (chrow), using [Steps](../PolynomialVisits/Steps.lean).
+- [Bessel](../PolynomialVisits/Bessel.lean) and [Chaos](../PolynomialVisits/Chaos.lean) give the finite and infinite Hilbert space bounds.
+- [PoissonChaos](../PolynomialVisits/PoissonChaos.lean) proves Lemma 6.1 as `PolynomialVisits.Counts.chaos`. Its assumptions are the two-time laws of the process, growth of the rates and square integrability of the test variable. `Rates.of_affine` derives the growth condition for the slopes in the paper. Constructing the process from prime factors is a separate assertion in §5.
 - [Divergence](../PolynomialVisits/Divergence.lean)
 
-The pointwise entropy inequalities are proved. The simultaneous coupling, analytic estimates and limit laws remain open.
+Lemma 6.1 and the pointwise entropy inequalities are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.
