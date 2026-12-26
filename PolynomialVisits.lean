@@ -115,3 +115,17 @@ public import PolynomialVisits.DisjointFactors
 public import PolynomialVisits.PolynomialMertens
 public import PolynomialVisits.CutoffRates
 public import PolynomialVisits.ArithmeticRates
+public import PolynomialVisits.AlternatingBlocks
+public import PolynomialVisits.TwoProducts
+public import PolynomialVisits.BlockCosts
+public import PolynomialVisits.SieveModel
+public import PolynomialVisits.SieveExpansion
+public import PolynomialVisits.SieveRelative
+public import PolynomialVisits.PeriodAverages
+public import PolynomialVisits.PeriodError
+public import PolynomialVisits.SievedInterval
+public import PolynomialVisits.SieveBands
+public import PolynomialVisits.SieveBudget
+public import PolynomialVisits.SieveTail
+public import PolynomialVisits.SieveResult
+public import PolynomialVisits.SieveThreshold
