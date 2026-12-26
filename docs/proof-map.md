@@ -10,7 +10,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 3 | One coupling for all thresholds | `prop:couple` | Open |
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
 | 5 | Independent increments above the cutoff | `lem:poisson` | Open |
-| 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | 6.1 proved, 6.2 open |
+| 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Both proved |
 | 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Open |
 | 8 | Weighted local estimates | `prop:short` | Open |
 | 9 | Returns to a prescribed level | Supporting argument | Open |
@@ -24,6 +24,11 @@ An open section may contain checked intermediate results. Its full statement is 
 - [CharlierKernel](../PolynomialVisits/CharlierKernel.lean) proves (chrow), using [Steps](../PolynomialVisits/Steps.lean).
 - [Bessel](../PolynomialVisits/Bessel.lean) and [Chaos](../PolynomialVisits/Chaos.lean) give the finite and infinite Hilbert space bounds.
 - [PoissonChaos](../PolynomialVisits/PoissonChaos.lean) proves Lemma 6.1 as `PolynomialVisits.Counts.chaos`. Its assumptions are the two-time laws of the process, growth of the rates and square integrability of the test variable. `Rates.of_affine` derives the growth condition for the slopes in the paper. Constructing the process from prime factors is a separate assertion in §5.
+- [Cells](../PolynomialVisits/Cells.lean) and [FixedTime](../PolynomialVisits/FixedTime.lean) prove pointwise completeness for any positive product of Poisson laws. [Expansion](../PolynomialVisits/Expansion.lean) gives convergence of the series for the centered cell variable.
+- [Raising](../PolynomialVisits/Raising.lean) and [FirstVariation](../PolynomialVisits/FirstVariation.lean) give the weighted difference and derivative identities, with the contribution from degree zero computed explicitly.
+- [UnitDifference](../PolynomialVisits/UnitDifference.lean) splits at total degree equal to time. [Walk](../PolynomialVisits/Walk.lean) iterates this estimate on lattice paths.
+- [Central](../PolynomialVisits/Central.lean) proves the estimate for arbitrary matching cells in a central band. [FirstDifferences](../PolynomialVisits/FirstDifferences.lean) specializes it to Lemma 6.2 as `PolynomialVisits.Counts.first_differences`.
+- [Increments](../PolynomialVisits/Increments.lean) supplies the count laws for nested sums of independent Poisson variables. [LinearModel](../PolynomialVisits/LinearModel.lean) realizes both §6 assumptions for every window length and linear rates. This checks applicability independently of the open arithmetic coupling.
 - [Divergence](../PolynomialVisits/Divergence.lean)
 
-Lemma 6.1 and the pointwise entropy inequalities are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.
+Both lemmas in §6 and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.

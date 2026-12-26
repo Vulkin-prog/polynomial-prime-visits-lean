@@ -7,8 +7,18 @@
    $$K(i,i+h)^2(1+|\alpha|_1/i) \le 1,\qquad w_i \le 4(1-K(i,i+h)).$$
    For $j \le i$, multiplication by $K(j,i)$ gives the difference of two entries in row $j$. Sum with stride $h$ on the right, and use $w_{i+h} \le w_i$ on the left. At most $h$ entries remain on each side. The resulting bound is $8h$, without separating near and distant times. It applies as soon as the fixed growth condition holds, in any finite dimension.
 
+## §6 · Self-duality, completeness and Lemma 6.2
+
+The Charlier recurrence gives $q(x) C_\alpha(x)^2=q(\alpha) C_x(\alpha)^2$. Sum over $\alpha$ and use the polynomial norm at index $x$. This gives the diagonal Parseval identity for each indicator and hence its expansion against any test variable. It also gives completeness on the full product law. No complex change of variable is required for this step.
+
+On the band $\tau_a/2\le x_a\le 2\tau_a$, the two adjacent masses differ by a factor at most two. We prove a finite expansion bound first, then take limits in finitely many cells. The allowed cells need only be injectively indexed, with both endpoints in the band and a common displacement. Their intermediate counts stay in the band. There is no need for a particular path to be fixed in advance.
+
+For the paper's boxes take $4\delta j\le \tau_{aj}$ and $B=1/(4\delta)$. The right side in (centdiff) can be taken to be
+$$8^{\|w\|_1}(8B+24)\,8h\,\mathbb E|F|^2.$$
+The constant coefficient is removed explicitly. Its uncentered contribution already diverges for one coordinate with mean $j$.
+
 ## §7 · Proof details
 
 The local split for the entropy density allows any threshold factor greater than one. The choice 2 recovers the constants in the text, including zero probability masses.
 
-Lemma 6.1 and the pointwise entropy inequalities are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+Both lemmas in §6 and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

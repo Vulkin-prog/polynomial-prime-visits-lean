@@ -2,4 +2,8 @@ module
 
 public import PolynomialVisits.Divergence
 public import PolynomialVisits.PoissonChaos
+public import PolynomialVisits.FirstDifferences
+public import PolynomialVisits.FirstVariation
+public import PolynomialVisits.FixedTime
+public import PolynomialVisits.LinearModel
 public import PolynomialVisits.Generating
