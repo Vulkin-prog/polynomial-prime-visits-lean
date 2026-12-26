@@ -8,7 +8,7 @@ PDF SHA-256 · `f05af767b9200e1125afc404ea6498189a2942f48d4634b835800cebf535a565
 
 The targets include the entropy sum, the weighted local estimates and the limiting laws for visits to moving levels.
 
-The two lemmas in §6 and Proposition 7.1 are proved, as are the three projected Poisson bounds (pcmax), (pclip) and (pctail). Theorems 1.1 and 7.2, (weightl2), (unwl2), (transfer), (visittransfer) and (weightedtv) are reduced to explicit probabilistic inputs. The arithmetic coupling, the Gaussian approximation (pcllt), other local estimates and limit laws remain open. No Palomar submission has been made for this work.
+The two lemmas in §6 and Proposition 7.1 are proved, as are the three projected Poisson bounds (pcmax), (pclip) and (pctail). The row bound (rowvis) and the model Bessel estimate are proved for arbitrary positive dimensions. Theorems 1.1 and 7.2, (weightl2), (unwl2), (transfer), (visittransfer) and (weightedtv) are reduced to explicit probabilistic inputs. The arithmetic coupling, the Gaussian approximation (pcllt), other local estimates and limit laws remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
