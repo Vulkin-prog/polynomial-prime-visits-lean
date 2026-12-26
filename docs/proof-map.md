@@ -11,7 +11,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
 | 5 | Independent increments above the cutoff | `lem:poisson` | Open |
 | 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Both proved |
-| 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Open |
+| 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Proposition 7.1 proved. Stein bound open |
 | 8 | Weighted local estimates | `prop:short` | Open |
 | 9 | Returns to a prescribed level | Supporting argument | Open |
 | 10 | Joint limits for moving targets in the plane | `th:curves` | Open |
@@ -33,4 +33,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Score](../PolynomialVisits/Score.lean) and [Transport](../PolynomialVisits/Transport.lean) bound the contribution of the last step. [SecondOrder](../PolynomialVisits/SecondOrder.lean) proves (secondorder) as `PolynomialVisits.second_order` on the full integer lattice with zero extension.
 
-Both lemmas in §6, the translated second-order estimate and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.
+- [SignedLaw](../PolynomialVisits/SignedLaw.lean) treats complex weights and total variation. [ShiftCell](../PolynomialVisits/ShiftCell.lean), [ShiftBound](../PolynomialVisits/ShiftBound.lean), [Minkowski](../PolynomialVisits/Minkowski.lean) and [ShiftSum](../PolynomialVisits/ShiftSum.lean) construct the central part and sum its weighted squared norm.
+- [EuclideanShift](../PolynomialVisits/EuclideanShift.lean) converts (shiftlaw) to the moment in [ShiftMoment](../PolynomialVisits/ShiftMoment.lean). [ShiftTails](../PolynomialVisits/ShiftTails.lean), [ShiftPartition](../PolynomialVisits/ShiftPartition.lean) and [Shell](../PolynomialVisits/Shell.lean) handle the complementary variation. [PoissonExponential](../PolynomialVisits/PoissonExponential.lean) proves the exponential tail bound from the Poisson marginals.
+- [Remainder](../PolynomialVisits/Remainder.lean), `Counts.decomposition`, proves both bounds in Proposition 7.1 for any common test of modulus at most one. The input is a coupling satisfying the stated mismatch, rate and shift bounds. Its arithmetic construction remains open.
+
+Both lemmas in §6 and Proposition 7.1 are proved, as are the pointwise entropy inequalities in §7. The simultaneous coupling, remaining analytic estimates and limit laws are open.

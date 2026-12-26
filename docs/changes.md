@@ -27,4 +27,10 @@ The linear correction at an observation cell is a single weighted Charlier polyn
 $$3\cdot 8^{\|w\|_1}(8B+24) B/j^2.$$
 It holds with no assumption linking the means at distinct times. The estimate before passing to the box applies to any injective family of initial cells with a common displacement and both endpoints in the central band.
 
-Both lemmas in §6, the translated second-order estimate and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Common shift and weighted remainder
+
+Proposition 7.1 only uses one exponential moment of the shift, $\mathbb E 32^{\|U\|_1}\le C$. Its constant need not be small. For the Euclidean tail given in the paper we can replace the decay parameter $c$ by $c/(r+1)^2$ to obtain the corresponding estimate with $\ell^1$ length in dimension $r$. Summing a geometric majorant gives this moment. Cauchy–Schwarz then bounds the sum over shifts with the cost from §6.
+
+The remainder estimate also applies to an arbitrary measurable integer vector $Z_j$ satisfying the mismatch budget. We first charge the full difference between $Z_j$ and $N_j+U$ to the error at cost at most twice the mismatch probability. Outside the box it now suffices to control the centered Poisson tails and the shift. A single tilted exponential gives the count bound. For a long shift the fourth-power tail bound already suffices after taking the square root and summing over time. In particular no separate tail hypothesis for $Z_j$ enters this proposition. It is still needed in other parts of the paper.
+
+Both lemmas in §6 and Proposition 7.1 are proved, as are the pointwise entropy inequalities in §7. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
