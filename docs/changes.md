@@ -51,4 +51,16 @@ The reduction handles the initial indices separately by comparison with all mean
 
 Cauchy–Schwarz on the fibers gives the bound even for a nonadditive projection that changes at each time, provided bounds for the projected reference measure and the entire residual are known. Instead of separating the cells where one summand dominates, the proof uses |a+b|² ≤ |a|² + 2|a+b||b|. In particular there is no need to estimate the local concentration of the exceptional measure. For the residual of the paper, additivity of the projection handles translations by the columns. The scale may be an arbitrary nonnegative function in place of the particular power of time.
 
-The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 and the weighted projection estimate (weightl2) are reduced to the probabilistic inputs, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Stein differences
+
+The proof of Theorem 7.2 admits three simplifications once the probabilistic inputs are available.
+
+1. For a complex measure $f$, put $E(x)=|f(x)|^2/q(x)$ and $c(x)=x_i/\tau_i-1$. The Stein square at $x$ divided by $q(x)$ equals the backward difference square at $x+e_i$ divided by $q(x+e_i)$, plus
+   $c(x+e_i)E(x+e_i)-c(x)E(x)-E(x)/\tau_i$.
+   Summing on a smaller box leaves an annulus and a nonpositive term. The ordinary difference estimate therefore suffices for both operators.
+2. Linearize the comparison law once using (exactchisq). Two differences of $q$ give exactly the translated remainder for $e_i+e_l$, including the case $i=l$. This handles bounded perturbations of the reference means without integration along a parameter segment.
+3. For the tails use the sum of the actual and comparison laws as the positive majorant. Fiberwise Cauchy–Schwarz and the maximum atom bound give the required weighted sum from fourth moments alone. The extra coordinate multiplier is absorbed outside the box by a constant times the squared displacement divided by $j^2$.
+
+The proof works for arbitrary comparison rates within bounded distance of the model, with the specified linear lower bound and projected maximum. The initial segment uses only bounded ratios of the actual first moments to the comparison rates. The estimates remain conditional on the arithmetic inputs.
+
+The two lemmas in §6 and Proposition 7.1 are proved. Theorems 1.1 and 7.2 and the weighted projection estimate (weightl2) are reduced to the probabilistic inputs, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -30,15 +30,15 @@ theorem summable_norm_sq (hf : Summable f) : Summable (fun x ↦ ‖f x‖^2) :=
     (pow_le_pow_left₀ (sum_nonneg fun _ _ ↦ norm_nonneg _)
       (hf.norm.sum_le_tsum s (fun _ _ ↦ norm_nonneg _)) 2)
 
-theorem pushMass_good (hw : 0 ≤ W) (hp : ∀ x, 0 ≤ p x) (hz : ∀ x, p x = 0 → a x = 0)
-    (hs : HasSum p 1) (ha : Summable a)
+theorem pushMass_good {M : ℝ} (hw : 0 ≤ W) (hp : ∀ x, 0 ≤ p x) (hz : ∀ x, p x = 0 → a x = 0)
+    (hs : HasSum p M) (ha : Summable a)
     (he : Summable (fun x ↦ ‖a x‖^2 / p x))
     (hk : ∀ y, W * pushMass φ p y ≤ K) :
-    (∑' y, ‖pushMass φ a y‖)^2 ≤ (∑' x, ‖a x‖^2 / p x) ∧
+    (∑' y, ‖pushMass φ a y‖)^2 ≤ M * (∑' x, ‖a x‖^2 / p x) ∧
     W * (∑' y, ‖pushMass φ a y‖^2) ≤ K * ∑' x, ‖a x‖^2 / p x := by
   constructor
   · have h := mass_cs hp hz hs.summable ha he
-    rw [hs.tsum_eq,one_mul] at h
+    rw [hs.tsum_eq] at h
     exact (pow_le_pow_left₀ (tsum_nonneg fun _ ↦ norm_nonneg _)
       (pushMass_l1 φ ha) 2).trans h
   have he' := pushMass_sum φ he
@@ -88,7 +88,7 @@ theorem projected_split {T : Finset X} (hw : 0 ≤ W) (hP : 0 ≤ P)
     ha x (fun h ↦ (ht x h).ne' hx)
   have he' (x) (hx : x ∉ T) : ‖a x‖^2 / p x = 0 := by simp [ha x hx]
   have hg := pushMass_good hw hp hz hs ha' (summable_of_ne_finset_zero he') hk
-  rw [tsum_eq_sum he'] at hg
+  rw [one_mul,tsum_eq_sum he'] at hg
   have hf (y) : pushMass φ f y = pushMass φ a y + pushMass φ b y := by
     rw [funext he, pushMass_add φ ha' hb]
   refine (lawCost_split hf (pushMass_sum φ ha').summable
