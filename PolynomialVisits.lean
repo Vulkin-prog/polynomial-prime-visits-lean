@@ -268,3 +268,8 @@ public import PolynomialVisits.BlockStein
 public import PolynomialVisits.BlockDensity
 public import PolynomialVisits.BlockEstimates
 public import PolynomialVisits.BlockVariation
+public import PolynomialVisits.ProductLaw
+public import PolynomialVisits.BlockRadius
+public import PolynomialVisits.BlockEvents
+public import PolynomialVisits.BlockProcess
+public import PolynomialVisits.BlockApproximation
