@@ -143,3 +143,8 @@ public import PolynomialVisits.PrimeLists
 public import PolynomialVisits.RankinPrime
 public import PolynomialVisits.RankinBill
 public import PolynomialVisits.RelativeTails
+public import PolynomialVisits.RareCondition
+public import PolynomialVisits.ConditionMeasure
+public import PolynomialVisits.ConditionalCells
+public import PolynomialVisits.ConditionScale
+public import PolynomialVisits.Conditioning
