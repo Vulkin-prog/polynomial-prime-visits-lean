@@ -63,4 +63,10 @@ The proof of Theorem 7.2 admits three simplifications once the probabilistic inp
 
 The proof works for arbitrary comparison rates within bounded distance of the model, with the specified linear lower bound and projected maximum. The initial segment uses only bounded ratios of the actual first moments to the comparison rates. The estimates remain conditional on the arithmetic inputs.
 
-The two lemmas in §6 and Proposition 7.1 are proved. Theorems 1.1 and 7.2 and the weighted projection estimate (weightl2) are reduced to the probabilistic inputs, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## Projected Poisson atoms and transfer
+
+For (pcmax), lift a cube of side ⌊√j⌋ + 1 in the target lattice. Distinct translates of each finite subset of a fiber are disjoint. A product of one-dimensional majorants covers all the translated masses, and its total mass is bounded by the first variation of each Poisson law. This gives the full power of j without a Fourier transform. A signed exponential tilt gives (pctail) and the extra factor 1/√j in the one-step difference. A lift of each coordinate then gives (pclip). The same constant works for zero parameters at bounded times.
+
+The estimate (unwl2) can be combined with a simultaneous squared ℓ¹ estimate. The proof uses the scalar divergence inequality and fiberwise Cauchy–Schwarz. The proof of (transfer) keeps the sum of the reciprocal scales outside the well-coupled times explicit. Taking the conjugate phase at the very end gives (visittransfer) for every deterministic selection of levels and coefficients. These transfers still require the common coupling and the actual atom bounds.
+
+The two lemmas in §6 and Proposition 7.1 are proved, as are the three projected Poisson bounds (pcmax), (pclip) and (pctail). Theorems 1.1 and 7.2, (weightl2), (unwl2), (transfer) and (visittransfer) are reduced to explicit probabilistic inputs. The arithmetic coupling, the Gaussian approximation (pcllt), other local estimates and limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
