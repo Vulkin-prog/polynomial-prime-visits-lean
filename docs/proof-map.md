@@ -31,4 +31,6 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Increments](../PolynomialVisits/Increments.lean) supplies the count laws for nested sums of independent Poisson variables. [LinearModel](../PolynomialVisits/LinearModel.lean) realizes both §6 assumptions for every window length and linear rates. This checks applicability independently of the open arithmetic coupling.
 - [Divergence](../PolynomialVisits/Divergence.lean)
 
-Both lemmas in §6 and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.
+- [Score](../PolynomialVisits/Score.lean) and [Transport](../PolynomialVisits/Transport.lean) bound the contribution of the last step. [SecondOrder](../PolynomialVisits/SecondOrder.lean) proves (secondorder) as `PolynomialVisits.second_order` on the full integer lattice with zero extension.
+
+Both lemmas in §6, the translated second-order estimate and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open.

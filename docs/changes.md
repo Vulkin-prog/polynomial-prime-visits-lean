@@ -21,4 +21,10 @@ The constant coefficient is removed explicitly. Its uncentered contribution alre
 
 The local split for the entropy density allows any threshold factor greater than one. The choice 2 recovers the constants in the text, including zero probability masses.
 
-Both lemmas in §6 and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Translated Poisson masses
+
+The linear correction at an observation cell is a single weighted Charlier polynomial of degree one in each chosen direction. Apply the finite form of Lemma 6.2 to this polynomial and remove the last lattice step. The denominator stays at the starting cell, including for a reversed step. This avoids counting all pairs of steps. For $B=1/(4\delta)$ the squared bound in (secondorder) is at most
+$$3\cdot 8^{\|w\|_1}(8B+24) B/j^2.$$
+It holds with no assumption linking the means at distinct times. The estimate before passing to the box applies to any injective family of initial cells with a common displacement and both endpoints in the central band.
+
+Both lemmas in §6, the translated second-order estimate and the pointwise entropy inequalities in §7 are proved. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

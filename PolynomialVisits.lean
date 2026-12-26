@@ -7,3 +7,4 @@ public import PolynomialVisits.FirstVariation
 public import PolynomialVisits.FixedTime
 public import PolynomialVisits.LinearModel
 public import PolynomialVisits.Generating
+public import PolynomialVisits.SecondOrder
