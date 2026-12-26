@@ -232,3 +232,12 @@ public import PolynomialVisits.DiscrepancySlice
 public import PolynomialVisits.IntegerTails
 public import PolynomialVisits.ActualPeak
 public import PolynomialVisits.EntropyLaw
+public import PolynomialVisits.ProjectedLaw
+public import PolynomialVisits.GridPeak
+public import PolynomialVisits.LocalLaws
+public import PolynomialVisits.IntegerTransfer
+public import PolynomialVisits.SteinRates
+public import PolynomialVisits.SteinData
+public import PolynomialVisits.SteinComparison
+public import PolynomialVisits.SteinLaw
+public import PolynomialVisits.ProjectedError
