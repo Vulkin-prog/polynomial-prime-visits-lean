@@ -8,7 +8,7 @@ PDF SHA-256 · `f05af767b9200e1125afc404ea6498189a2942f48d4634b835800cebf535a565
 
 The targets include the entropy sum, the weighted local estimates and the limiting laws for visits to moving levels.
 
-Both lemmas in §6 and Proposition 7.1 are proved, as are the pointwise entropy inequalities in §7. The simultaneous coupling, remaining analytic estimates and limit laws are open. No Palomar submission has been made for this work.
+The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 is reduced to the probabilistic inputs in §§3 and 5, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 

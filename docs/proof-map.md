@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Open |
+| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Theorem 1.1 reduced to §§3 and 5. All four arithmetic results remain open |
 | 2 | A relative sieve estimate | `lem:relative` | Open |
 | 3 | One coupling for all thresholds | `prop:couple` | Open |
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
@@ -37,4 +37,10 @@ An open section may contain checked intermediate results. Its full statement is 
 - [EuclideanShift](../PolynomialVisits/EuclideanShift.lean) converts (shiftlaw) to the moment in [ShiftMoment](../PolynomialVisits/ShiftMoment.lean). [ShiftTails](../PolynomialVisits/ShiftTails.lean), [ShiftPartition](../PolynomialVisits/ShiftPartition.lean) and [Shell](../PolynomialVisits/Shell.lean) handle the complementary variation. [PoissonExponential](../PolynomialVisits/PoissonExponential.lean) proves the exponential tail bound from the Poisson marginals.
 - [Remainder](../PolynomialVisits/Remainder.lean), `Counts.decomposition`, proves both bounds in Proposition 7.1 for any common test of modulus at most one. The input is a coupling satisfying the stated mismatch, rate and shift bounds. Its arithmetic construction remains open.
 
-Both lemmas in §6 and Proposition 7.1 are proved, as are the pointwise entropy inequalities in §7. The simultaneous coupling, remaining analytic estimates and limit laws are open.
+- [GridMean](../PolynomialVisits/GridMean.lean) and [PoissonLinear](../PolynomialVisits/PoissonLinear.lean) give the moment formulas. [PoissonQuadratic](../PolynomialVisits/PoissonQuadratic.lean) proves (exactchisq). [PoissonReverse](../PolynomialVisits/PoissonReverse.lean) gives the second exact identity with the corrected denominator.
+- [PoissonComparison](../PolynomialVisits/PoissonComparison.lean), [CountLattice](../PolynomialVisits/CountLattice.lean) and [TransferredCost](../PolynomialVisits/TransferredCost.lean) pass from the integer lattice to the corrected law on the nonnegative lattice.
+- [Entropy](../PolynomialVisits/Entropy.lean) bounds total variation. [PoissonProjection](../PolynomialVisits/PoissonProjection.lean) proves (projectionkl) and the minimum property. [EntropySplit](../PolynomialVisits/EntropySplit.lean), [ShiftEntropy](../PolynomialVisits/ShiftEntropy.lean) and [CoupledEntropy](../PolynomialVisits/CoupledEntropy.lean) deduce a finite sum estimate from (logtail).
+- [LogCell](../PolynomialVisits/LogCell.lean), [LogDensity](../PolynomialVisits/LogDensity.lean) and [Fourth](../PolynomialVisits/Fourth.lean) prove (logtail) from the moment and atom estimates. [LargeTimes](../PolynomialVisits/LargeTimes.lean) also treats bounded times.
+- [EntropyTheorem](../PolynomialVisits/EntropyTheorem.lean), `Counts.entropy_theorem`, proves the three conclusions of Theorem 1.1 for any process with the stated probabilistic inputs. The fourth moment, maximum atom, mean approximation and common coupling for the actual prime counts are still required.
+
+The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 is reduced to the probabilistic inputs in §§3 and 5, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open.

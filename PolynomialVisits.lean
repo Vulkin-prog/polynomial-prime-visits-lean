@@ -10,3 +10,4 @@ public import PolynomialVisits.Generating
 public import PolynomialVisits.SecondOrder
 public import PolynomialVisits.Remainder
 public import PolynomialVisits.EuclideanShift
+public import PolynomialVisits.EntropyTheorem

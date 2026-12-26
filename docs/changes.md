@@ -33,4 +33,18 @@ Proposition 7.1 only uses one exponential moment of the shift, $\mathbb E 32^{\|
 
 The remainder estimate also applies to an arbitrary measurable integer vector $Z_j$ satisfying the mismatch budget. We first charge the full difference between $Z_j$ and $N_j+U$ to the error at cost at most twice the mismatch probability. Outside the box it now suffices to control the centered Poisson tails and the shift. A single tilted exponential gives the count bound. For a long shift the fourth-power tail bound already suffices after taking the square root and summing over time. In particular no separate tail hypothesis for $Z_j$ enters this proposition. It is still needed in other parts of the paper.
 
-Both lemmas in §6 and Proposition 7.1 are proved, as are the pointwise entropy inequalities in §7. The simultaneous coupling, remaining analytic estimates and limit laws are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Changing the denominator in the quadratic remainder
+
+Let $q_t$ be a product Poisson law with strictly positive means. Write $u=t+w$ and $S(x)=\sum_i w_i(x_i/t_i-1)$. For $R=q_u-q_t(1+S)$, the paper gives the exact value
+$$\sum_x R(x)^2/q_t(x)=e^a-1-a,\qquad a=\sum_i w_i^2/t_i.$$
+Lean checks the identity for any nonnegative $u$, even if some new means vanish.
+
+If all new means are positive, a second identity gives the error directly in the norm needed in the entropy proof. Write $b=\sum_i w_i^2/u_i$. Then
+$$\sum_x R(x)^2/q_u(x)=e^b(1-b+b^2)-1\le e^b b^2.$$
+Indeed $q_t^2/q_u=e^b q_v$ pointwise, with $v_i=t_i^2/u_i$. Under $q_v$ the score $S$ has mean $-b$ and variance $b$. Expanding the square proves the identity. The inequality follows from $1-b\le e^{-b}$. Thus one can transfer the linear correction over the entire lattice at once. Only the original central error from Proposition 7.1 needs a comparison of the two weights on the box. No priority claim is intended.
+
+The information projection allows zero coordinates in the actual mean. Such a coordinate vanishes on every cell of positive mass. The proof of the total variation bound uses the elementary square-root inequality for the entropy density and gives $\mathrm{TV}^2\le\mathrm{KL}$, which suffices for summability. The proof of the logarithmic moment uses the monotone upper approximation in Stirling's formula and the assumed fourth moment and maximum atom.
+
+The reduction handles the initial indices separately by comparison with all means equal to one. The final explicit bound is uniform over the chosen finite set of times and independent of its last index. It does not construct the coupling or supply the arithmetic moment and atom estimates.
+
+The two lemmas in §6 and Proposition 7.1 are proved. Theorem 1.1 is reduced to the probabilistic inputs in §§3 and 5, with explicit constants. The arithmetic coupling, the other analytic estimates and the limit laws remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
