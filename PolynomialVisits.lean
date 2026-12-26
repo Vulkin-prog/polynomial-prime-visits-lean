@@ -52,3 +52,9 @@ public import PolynomialVisits.LocalError
 public import PolynomialVisits.LevelTransfer
 public import PolynomialVisits.VisitDuality
 public import PolynomialVisits.VisitTransfer
+public import PolynomialVisits.LatticeVariation
+public import PolynomialVisits.ModelVariation
+public import PolynomialVisits.MeanVariation
+public import PolynomialVisits.ZeroScale
+public import PolynomialVisits.VariationTransfer
+public import PolynomialVisits.WeightedVariation
