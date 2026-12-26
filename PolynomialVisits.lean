@@ -170,3 +170,10 @@ public import PolynomialVisits.HighDistance
 public import PolynomialVisits.UniformDiscrepancy
 public import PolynomialVisits.TailWeights
 public import PolynomialVisits.DiscrepancyMoments
+public import PolynomialVisits.LocalRoots
+public import PolynomialVisits.MaximalCoupling
+public import PolynomialVisits.PoissonAtoms
+public import PolynomialVisits.PrimeLink
+public import PolynomialVisits.Glue
+public import PolynomialVisits.ProductLink
+public import PolynomialVisits.PoissonChain
