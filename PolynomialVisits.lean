@@ -159,3 +159,14 @@ public import PolynomialVisits.SampleLaw
 public import PolynomialVisits.PrimeMatching
 public import PolynomialVisits.CellDefect
 public import PolynomialVisits.SameShift
+public import PolynomialVisits.PrimeIntervals
+public import PolynomialVisits.EventBounds
+public import PolynomialVisits.UpperMoment
+public import PolynomialVisits.ActualMultiplicity
+public import PolynomialVisits.ListDistance
+public import PolynomialVisits.DiscrepancyScale
+public import PolynomialVisits.DiscrepancyTail
+public import PolynomialVisits.HighDistance
+public import PolynomialVisits.UniformDiscrepancy
+public import PolynomialVisits.TailWeights
+public import PolynomialVisits.DiscrepancyMoments
