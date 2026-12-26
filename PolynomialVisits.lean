@@ -273,3 +273,12 @@ public import PolynomialVisits.BlockRadius
 public import PolynomialVisits.BlockEvents
 public import PolynomialVisits.BlockProcess
 public import PolynomialVisits.BlockApproximation
+public import PolynomialVisits.ScalarLocal
+public import PolynomialVisits.ScalarError
+public import PolynomialVisits.SignCells
+public import PolynomialVisits.BothSigns
+public import PolynomialVisits.SignProfile
+public import PolynomialVisits.SignInterval
+public import PolynomialVisits.SignSetting
+public import PolynomialVisits.PrimeSigns
+public import PolynomialVisits.SmallSign
