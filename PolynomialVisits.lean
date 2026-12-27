@@ -428,3 +428,4 @@ public import PolynomialVisits.Guessing
 public import PolynomialVisits.BalanceProduct
 public import PolynomialVisits.RemoveSmall
 public import PolynomialVisits.SquareTail
+public import PolynomialVisits.DivisorTest
