@@ -13,7 +13,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Both proved |
 | 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Both proved, including the estimates for mixed projections |
 | 8 | Weighted local estimates | `prop:short` | Open |
-| 9 | Returns to a prescribed level | Supporting argument | Model moment bound and exact decomposition proved |
+| 9 | Returns to a prescribed level | Supporting argument | Model moment bound, exact decomposition and simplex limits proved |
 | 10 | Joint limits for moving targets in the plane | `th:curves` | Open |
 | 11 | The sign carried by the small factors | `th:small` | Theorem 11.1 proved. Further consequences tracked separately |
 
@@ -169,4 +169,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [OrderedProduct](../PolynomialVisits/OrderedProduct.lean), [WeightedVisits](../PolynomialVisits/WeightedVisits.lean) and [OccupationBound](../PolynomialVisits/OccupationBound.lean) give the exact sum over gaps in `Occupation.factorial_moment`, a quantitative bound for the repeated times in `Occupation.factorial_error` and the model estimate in `Occupation.Kernel.abs_moment` for all deterministic targets and bounded real weights.
 
-Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. Equations (steinsign), (strongfreq) and (band) are also proved. The model half of (visitmoment) is proved at every order, as is the bound for repeated times. The nonzero tilts, short windows, optimality and limit laws are still open.
+### Simplex volumes in §9
+
+[GapMesh](../PolynomialVisits/GapMesh.lean), [SquareMesh](../PolynomialVisits/SquareMesh.lean), [LogMesh](../PolynomialVisits/LogMesh.lean), [GapVolume](../PolynomialVisits/GapVolume.lean) and [SimplexLimit](../PolynomialVisits/SimplexLimit.lean) prove the exact cell identities and the two limits for the sum in (sumgaps). `Occupation.Region.weighted_limit` allows bounded integrands of all the gaps with an almost everywhere limit in the new coordinates. `Occupation.simplex_mass` gives both constants at arbitrary order, and `Occupation.mass_asymptotic` gives the asymptotics of J.
+
+Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. Equations (steinsign), (strongfreq) and (band) are also proved. The model half of (visitmoment) is proved at every order, as are the bound for repeated times and both simplex asymptotics. The nonzero tilts, short windows, optimality and limit laws are still open.

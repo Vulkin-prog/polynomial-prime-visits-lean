@@ -295,3 +295,8 @@ public import PolynomialVisits.StepGaussian
 public import PolynomialVisits.OrderedProduct
 public import PolynomialVisits.WeightedVisits
 public import PolynomialVisits.OccupationBound
+public import PolynomialVisits.GapMesh
+public import PolynomialVisits.SquareMesh
+public import PolynomialVisits.LogMesh
+public import PolynomialVisits.GapVolume
+public import PolynomialVisits.SimplexLimit
