@@ -315,3 +315,7 @@ public import PolynomialVisits.RareTimes
 public import PolynomialVisits.RandomLevel
 public import PolynomialVisits.OccupationTransfer
 public import PolynomialVisits.BlockOccupation
+public import PolynomialVisits.MomentComparison
+public import PolynomialVisits.BlockComparison
+public import PolynomialVisits.UniformMoment
+public import PolynomialVisits.BlockCentral
