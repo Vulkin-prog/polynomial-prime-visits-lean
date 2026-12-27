@@ -401,3 +401,4 @@ public import PolynomialVisits.QuadraticResponse
 public import PolynomialVisits.MassCovariance
 public import PolynomialVisits.BlockCovariance
 public import PolynomialVisits.BlockCorrelation
+public import PolynomialVisits.TiltMargin
