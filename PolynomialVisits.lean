@@ -365,3 +365,8 @@ public import PolynomialVisits.RecordLaplace
 public import PolynomialVisits.ScalarResolvent
 public import PolynomialVisits.DiagonalLaplace
 public import PolynomialVisits.GammaProduct
+public import PolynomialVisits.OnePointTests
+public import PolynomialVisits.OnePointMean
+public import PolynomialVisits.JointMethod
+public import PolynomialVisits.VectorTests
+public import PolynomialVisits.BlockTotals
