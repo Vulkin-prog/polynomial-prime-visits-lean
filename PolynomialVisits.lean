@@ -407,3 +407,4 @@ public import PolynomialVisits.UniformTilt
 public import PolynomialVisits.SelectedMoment
 public import PolynomialVisits.RareTilts
 public import PolynomialVisits.LogTransform
+public import PolynomialVisits.GaussianAtom
