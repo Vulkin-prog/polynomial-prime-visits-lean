@@ -424,3 +424,4 @@ public import PolynomialVisits.RateComparison
 public import PolynomialVisits.AveragedSigns
 public import PolynomialVisits.IndependentSigns
 public import PolynomialVisits.SameInteger
+public import PolynomialVisits.Guessing
