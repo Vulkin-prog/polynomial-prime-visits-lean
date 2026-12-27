@@ -382,3 +382,12 @@ public import PolynomialVisits.MassBorel
 public import PolynomialVisits.MeasureTests
 public import PolynomialVisits.TimeMeasures
 public import PolynomialVisits.BlockMeasures
+public import PolynomialVisits.TruncatedMean
+public import PolynomialVisits.MeasureReading
+public import PolynomialVisits.TimeEnvelopes
+public import PolynomialVisits.EnvelopeLimit
+public import PolynomialVisits.LimitFunctional
+public import PolynomialVisits.BlockReadings
+public import PolynomialVisits.Polarization
+public import PolynomialVisits.ProbeProducts
+public import PolynomialVisits.BlockProducts
