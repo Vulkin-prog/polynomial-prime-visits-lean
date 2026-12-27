@@ -327,3 +327,12 @@ public import PolynomialVisits.HalfGaussian
 public import PolynomialVisits.Empirical
 public import PolynomialVisits.PlanarScale
 public import PolynomialVisits.BlockLimits
+public import PolynomialVisits.RecordGap
+public import PolynomialVisits.RecordScale
+public import PolynomialVisits.CurveVariation
+public import PolynomialVisits.CurveSeparation
+public import PolynomialVisits.CurveShift
+public import PolynomialVisits.GaussianShape
+public import PolynomialVisits.MovingTarget
+public import PolynomialVisits.MovingGaussian
+public import PolynomialVisits.RegularGaps
