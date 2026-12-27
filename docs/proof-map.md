@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Theorem 1.1, both upper bounds of Theorem 1.2 and Corollary 1.4 proved. Optimality and Theorem 1.3 remain open |
+| 1 | The distribution as the prime cutoff varies | `th:entropy`, `th:local`, `th:visits`, `cor:one` | Theorems 1.1 and 1.2 and Corollary 1.4 proved. Theorem 1.3 remains open |
 | 2 | A relative sieve estimate | `lem:relative` | Proved |
 | 3 | One coupling for all thresholds | `prop:couple` | All three bounds at zero tilt for one integer. Nonzero tilts open |
 | 4 | Short windows and moderate deviations | `th:windows`, `prop:mgf` | Open |
@@ -13,7 +13,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | A quadratic estimate for Charlier expansions | `lem:chaos`, `lem:diff` | Both proved |
 | 7 | The mean correction and relative entropy | `prop:remainder`, `th:stein` | Both proved, including the estimates for mixed projections |
 | 8 | Weighted local estimates | `prop:short` | Open |
-| 9 | Returns to a prescribed level | Supporting argument | Model moment bounds, central moment limits and positive excess proved |
+| 9 | Returns to a prescribed level | Supporting argument | Model moment bounds, central model limits and arithmetic sharpness proved |
 | 10 | Joint limits for moving targets in the plane | `th:curves` | Open |
 | 11 | The sign carried by the small factors | `th:small` | Theorem 11.1 proved. Further consequences tracked separately |
 
@@ -179,4 +179,10 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [Excess](../PolynomialVisits/Excess.lean) and [UniformExcess](../PolynomialVisits/UniformExcess.lean) give `Occupation.uniform_surplus`, a strictly positive lower bound for the model expectation in (positive). The bound is uniform over all horizons beyond a fixed threshold and all sampling spaces satisfying the same Gaussian and peak estimates.
 
-Theorem 1.1, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1, Theorems 7.2 and 11.1 and both upper bounds of Theorem 1.2 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. Equations (steinsign), (strongfreq) and (band) are also proved. The model half of (visitmoment) is proved at every order, as are the bound for repeated times and both simplex asymptotics. All central moments converge in the model, with any bounded perturbation of the target. The nonzero tilts, short windows, optimality and the arithmetic limit laws are still open.
+### Optimality in Theorem 1.2
+
+[CountTransfer](../PolynomialVisits/CountTransfer.lean) and [ExcessTest](../PolynomialVisits/ExcessTest.lean) transfer the positive part by the L¹ estimate, and prove the exact finite identity preceding the limit in (positive). [DualWeight](../PolynomialVisits/DualWeight.lean) rules out any divergent multiplier. [BlockTargets](../PolynomialVisits/BlockTargets.lean) and [BlockOptimal](../PolynomialVisits/BlockOptimal.lean) specialize the argument to the sampled integers.
+
+`Blocks.optimality` proves that for any prescribed bound, the weighted sum exceeds it at the **central level alone** for all sufficiently large horizons T ≤ M and large L. The explicit test `Blocks.centralTest` depends on the sampled integers, with no reference to auxiliary Poisson variables, and is the same at every threshold. `Blocks.centralTest_le` checks its modulus. This completes the two sharpness claims in addition to the upper bounds in `Blocks.local_laws`.
+
+Theorems 1.1 and 1.2, Corollary 1.4, Lemmas 2.1 and 5.1, both lemmas in §6, Proposition 7.1 and Theorems 7.2 and 11.1 are proved. The mixed projection, variation and Stein results apply to any fixed positive number of independent samples. This includes (weightedtv), (weightl2), (unwl2), (transfer) and (visittransfer). The estimates (localfacts), (exceptionalp), (actualmom), (actualtail), (pcmax), (pclip), (pctail), (pcllt), (rowvis) and the model Bessel estimate are proved. The simultaneous coupling, (defect), (Eun), (sameshift), (dtail), (Dmoment) and (tiltlocal) at zero are proved for one sampled integer. Equations (steinsign), (strongfreq) and (band) are also proved. The model half of (visitmoment) is proved at every order, as are the bound for repeated times and both simplex asymptotics. All central moments converge in the model, with any bounded perturbation of the target. The nonzero tilts, short windows and the arithmetic limit laws are still open.

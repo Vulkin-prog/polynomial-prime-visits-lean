@@ -305,3 +305,8 @@ public import PolynomialVisits.GaussianWalk
 public import PolynomialVisits.ModelCentral
 public import PolynomialVisits.Excess
 public import PolynomialVisits.UniformExcess
+public import PolynomialVisits.DualWeight
+public import PolynomialVisits.CountTransfer
+public import PolynomialVisits.ExcessTest
+public import PolynomialVisits.BlockTargets
+public import PolynomialVisits.BlockOptimal
