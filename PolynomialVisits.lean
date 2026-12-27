@@ -353,3 +353,5 @@ public import PolynomialVisits.LastRecord
 public import PolynomialVisits.RecordPieces
 public import PolynomialVisits.TerminalOperator
 public import PolynomialVisits.RecordRecursion
+public import PolynomialVisits.OneCurve
+public import PolynomialVisits.BlockGamma
