@@ -406,3 +406,4 @@ public import PolynomialVisits.ProjectedTilts
 public import PolynomialVisits.UniformTilt
 public import PolynomialVisits.SelectedMoment
 public import PolynomialVisits.RareTilts
+public import PolynomialVisits.LogTransform
