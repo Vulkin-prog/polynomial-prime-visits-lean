@@ -288,3 +288,10 @@ public import PolynomialVisits.ChowlaCriterion
 public import PolynomialVisits.ScalarStein
 public import PolynomialVisits.ParityMultiplier
 public import PolynomialVisits.ParityBand
+public import PolynomialVisits.GapIndex
+public import PolynomialVisits.ArrivalLaw
+public import PolynomialVisits.BlockWalk
+public import PolynomialVisits.StepGaussian
+public import PolynomialVisits.OrderedProduct
+public import PolynomialVisits.WeightedVisits
+public import PolynomialVisits.OccupationBound
