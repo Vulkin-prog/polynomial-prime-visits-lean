@@ -310,3 +310,8 @@ public import PolynomialVisits.CountTransfer
 public import PolynomialVisits.ExcessTest
 public import PolynomialVisits.BlockTargets
 public import PolynomialVisits.BlockOptimal
+public import PolynomialVisits.LateTimes
+public import PolynomialVisits.RareTimes
+public import PolynomialVisits.RandomLevel
+public import PolynomialVisits.OccupationTransfer
+public import PolynomialVisits.BlockOccupation
