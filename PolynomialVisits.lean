@@ -391,3 +391,8 @@ public import PolynomialVisits.BlockReadings
 public import PolynomialVisits.Polarization
 public import PolynomialVisits.ProbeProducts
 public import PolynomialVisits.BlockProducts
+public import PolynomialVisits.ProductTests
+public import PolynomialVisits.SplitResponse
+public import PolynomialVisits.TimeRestriction
+public import PolynomialVisits.IndependentPortions
+public import PolynomialVisits.BlockIndependence
