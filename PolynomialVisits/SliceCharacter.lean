@@ -124,6 +124,23 @@ theorem slice_eq (hT : observed L t B ⊆ observed L M B)
   rw [active_sum _ _ hT,cutSum]
   exact sum_congr rfl fun p _ ↦ ite_eq_left (mem_observed.mp p.2).2.1
 
+/-- Partition before specializing the sets of primes or the target group.
+This keeps the cancellation identity independent of the two cutoff formulas. -/
+theorem subtract_subset {ι D : Type*} [AddCommGroup D] {U V W : Finset ℕ}
+    (hu : U ⊆ V) (ht : V ⊆ W) (F : ℕ → (ι → ℕ) → D) (x : W → ι → ℕ) :
+    (∑ p : ↥(V \ U), F p (project (sdiff_subset.trans ht) x p)) =
+      (∑ p : V, F p (project ht x p)) - ∑ p : U, F p (project (hu.trans ht) x p) := by
+  rw [eq_sub_iff_add_eq,add_comm]
+  exact (split_sum hu (fun p ↦ F p (project ht x p))).symm
+
+theorem cutSum_difference {ι D : Type*} [AddCommGroup D] {u : ℝ}
+    (hu : observed L u B ⊆ observed L t B) (ht : observed L t B ⊆ observed L M B)
+    (F : ℕ → (ι → ℕ) → D) (x : observed L M B → ι → ℕ) :
+    cutSum L t F (project (sdiff_subset.trans ht : observed L t B \ observed L u B ⊆ _) x) =
+      cutSum L t F x - cutSum L u F x := by
+  rw [active_sum F x ht, active_sum F x (hu.trans ht), ← subtract_subset hu ht, cutSum]
+  exact sum_congr rfl fun p _ ↦ ite_eq_left (mem_observed.mp (mem_sdiff.mp p.2).1).2.1
+
 omit [Fintype I] [∀ i, Fintype (J i)] [Fintype κ] in
 theorem slice_diff {u : ℝ} (hu : observed L u B ⊆ observed L t B)
     (ht : observed L t B ⊆ observed L M B) (m : ∀ i, J i → Bool)
@@ -135,11 +152,7 @@ theorem slice_diff {u : ℝ} (hu : observed L u B ⊆ observed L t B)
   have he (i : I) : cutSum L t (Valuations.score (m i))
       (project (sdiff_subset.trans ht : observed L t B \ observed L u B ⊆ _) (z i).2) =
       planCount P s L M B t m false i (z i) - planCount P s L M B u m false i (z i) := by
-    change _ = cutSum L t (Valuations.score (m i)) (z i).2 -
-      cutSum L u (Valuations.score (m i)) (z i).2
-    rw [active_sum _ _ ht,active_sum _ _ (hu.trans ht),split_sum hu,cutSum]
-    erw [add_sub_cancel_left]
-    exact sum_congr rfl fun p _ ↦ ite_eq_left (mem_observed.mp (mem_sdiff.mp p.2).1).2.1
+    exact cutSum_difference hu ht (Valuations.score (m i)) (z i).2
   funext ⟨i,j⟩
   exact congrFun (he i) j
 
