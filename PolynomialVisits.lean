@@ -396,3 +396,8 @@ public import PolynomialVisits.SplitResponse
 public import PolynomialVisits.TimeRestriction
 public import PolynomialVisits.IndependentPortions
 public import PolynomialVisits.BlockIndependence
+public import PolynomialVisits.TimeIncrement
+public import PolynomialVisits.QuadraticResponse
+public import PolynomialVisits.MassCovariance
+public import PolynomialVisits.BlockCovariance
+public import PolynomialVisits.BlockCorrelation
