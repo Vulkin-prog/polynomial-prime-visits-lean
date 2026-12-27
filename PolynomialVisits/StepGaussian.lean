@@ -51,7 +51,7 @@ theorem step_distribution (hi : i < j) (hj : j ≤ T)
     refine ⟨_,H.increment hm hn hi,?_⟩
     rw [stepChance,startAt_pos _ hp,H.transition hm hn hi.le]
 
-theorem model_kernel (P : PoissonBounds φ B (2*D) K)
+theorem model_kernel [DecidableEq ι] (P : PoissonBounds φ B (2*D) K)
     (W : Walk μ T (modelAt φ N)) : Kernel μ T (Fintype.card κ) (modelAt φ N) K := by
   refine ⟨W,fun j hj ↦ modelAt_measurable φ (H.meas j hj),P.positive,?_⟩
   intro i j hi hj x

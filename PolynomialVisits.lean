@@ -300,3 +300,8 @@ public import PolynomialVisits.SquareMesh
 public import PolynomialVisits.LogMesh
 public import PolynomialVisits.GapVolume
 public import PolynomialVisits.SimplexLimit
+public import PolynomialVisits.ChainLimit
+public import PolynomialVisits.GaussianWalk
+public import PolynomialVisits.ModelCentral
+public import PolynomialVisits.Excess
+public import PolynomialVisits.UniformExcess
