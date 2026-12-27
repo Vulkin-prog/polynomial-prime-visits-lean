@@ -418,3 +418,4 @@ public import PolynomialVisits.HitWindow
 public import PolynomialVisits.PathIncrements
 public import PolynomialVisits.FixedResponse
 public import PolynomialVisits.Curvature
+public import PolynomialVisits.PathComparison
