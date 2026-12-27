@@ -336,3 +336,9 @@ public import PolynomialVisits.GaussianShape
 public import PolynomialVisits.MovingTarget
 public import PolynomialVisits.MovingGaussian
 public import PolynomialVisits.RegularGaps
+public import PolynomialVisits.VisitWord
+public import PolynomialVisits.WordMoment
+public import PolynomialVisits.TimeTest
+public import PolynomialVisits.RecordWeight
+public import PolynomialVisits.WordLimit
+public import PolynomialVisits.ModelCurves
