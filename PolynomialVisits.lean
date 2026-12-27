@@ -377,3 +377,8 @@ public import PolynomialVisits.ResolventIntegral
 public import PolynomialVisits.ResolventEquation
 public import PolynomialVisits.ResolventLimit
 public import PolynomialVisits.BlockLaplace
+public import PolynomialVisits.MassEmbedding
+public import PolynomialVisits.MassBorel
+public import PolynomialVisits.MeasureTests
+public import PolynomialVisits.TimeMeasures
+public import PolynomialVisits.BlockMeasures
