@@ -342,3 +342,8 @@ public import PolynomialVisits.TimeTest
 public import PolynomialVisits.RecordWeight
 public import PolynomialVisits.WordLimit
 public import PolynomialVisits.ModelCurves
+public import PolynomialVisits.CombinedPrice
+public import PolynomialVisits.CombinedTransfer
+public import PolynomialVisits.BlockMixture
+public import PolynomialVisits.UniformCurves
+public import PolynomialVisits.BlockCurves
