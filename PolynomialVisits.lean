@@ -347,3 +347,9 @@ public import PolynomialVisits.CombinedTransfer
 public import PolynomialVisits.BlockMixture
 public import PolynomialVisits.UniformCurves
 public import PolynomialVisits.BlockCurves
+public import PolynomialVisits.RecordCube
+public import PolynomialVisits.RecordAppend
+public import PolynomialVisits.LastRecord
+public import PolynomialVisits.RecordPieces
+public import PolynomialVisits.TerminalOperator
+public import PolynomialVisits.RecordRecursion
