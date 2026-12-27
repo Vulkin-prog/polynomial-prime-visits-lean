@@ -410,3 +410,4 @@ public import PolynomialVisits.LogTransform
 public import PolynomialVisits.GaussianAtom
 public import PolynomialVisits.LocalChar
 public import PolynomialVisits.PoolAssembly
+public import PolynomialVisits.SaddleLimit
