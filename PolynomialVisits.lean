@@ -405,3 +405,4 @@ public import PolynomialVisits.TiltMargin
 public import PolynomialVisits.ProjectedTilts
 public import PolynomialVisits.UniformTilt
 public import PolynomialVisits.SelectedMoment
+public import PolynomialVisits.RareTilts
