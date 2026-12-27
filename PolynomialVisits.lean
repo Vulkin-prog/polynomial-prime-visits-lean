@@ -427,3 +427,4 @@ public import PolynomialVisits.SameInteger
 public import PolynomialVisits.Guessing
 public import PolynomialVisits.BalanceProduct
 public import PolynomialVisits.RemoveSmall
+public import PolynomialVisits.SquareTail
