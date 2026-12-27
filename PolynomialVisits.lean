@@ -421,3 +421,4 @@ public import PolynomialVisits.Curvature
 public import PolynomialVisits.PathComparison
 public import PolynomialVisits.ShortWindows
 public import PolynomialVisits.RateComparison
+public import PolynomialVisits.AveragedSigns
