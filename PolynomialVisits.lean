@@ -429,3 +429,4 @@ public import PolynomialVisits.BalanceProduct
 public import PolynomialVisits.RemoveSmall
 public import PolynomialVisits.SquareTail
 public import PolynomialVisits.DivisorTest
+public import PolynomialVisits.LastThreshold
