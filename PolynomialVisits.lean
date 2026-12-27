@@ -370,3 +370,10 @@ public import PolynomialVisits.OnePointMean
 public import PolynomialVisits.JointMethod
 public import PolynomialVisits.VectorTests
 public import PolynomialVisits.BlockTotals
+public import PolynomialVisits.OverlapForm
+public import PolynomialVisits.ResolventForm
+public import PolynomialVisits.ResolventBox
+public import PolynomialVisits.ResolventIntegral
+public import PolynomialVisits.ResolventEquation
+public import PolynomialVisits.ResolventLimit
+public import PolynomialVisits.BlockLaplace
