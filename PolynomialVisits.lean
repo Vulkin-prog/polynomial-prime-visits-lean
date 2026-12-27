@@ -358,3 +358,10 @@ public import PolynomialVisits.BlockGamma
 public import PolynomialVisits.Volterra
 public import PolynomialVisits.RecordSeries
 public import PolynomialVisits.SeriesSolution
+public import PolynomialVisits.TightFamilies
+public import PolynomialVisits.NegativeSeries
+public import PolynomialVisits.LaplaceLimit
+public import PolynomialVisits.RecordLaplace
+public import PolynomialVisits.ScalarResolvent
+public import PolynomialVisits.DiagonalLaplace
+public import PolynomialVisits.GammaProduct
