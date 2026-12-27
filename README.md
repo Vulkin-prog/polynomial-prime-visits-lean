@@ -6,7 +6,7 @@ PDF SHA-256 · `f05af767b9200e1125afc404ea6498189a2942f48d4634b835800cebf535a565
 
 ## Lean formalization
 
-All 16 numbered results have Lean proofs. Work on further consequences in §11 and on the comparison package is in progress. Corollary 1.4 is conditional. The formalization does not assert Chowla's conjecture.
+All 16 numbered results have Lean proofs, as do the opening examples and applications of §11. Corollary 1.4 and the large-divisor criterion are conditional. The required cancellation on large divisors and Chowla's conjecture remain open. The comparison package is in preparation.
 
 Theorems 1.1–1.3 and Corollary 1.4 address entropy, local estimates and limits for visits to moving levels. The proof map identifies the arithmetic statements and the intermediate results for §§2–11. The changes document records stronger bounds, including the shorter logarithmic factor in Proposition 8.1.
 

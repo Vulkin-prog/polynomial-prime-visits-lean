@@ -430,3 +430,4 @@ public import PolynomialVisits.RemoveSmall
 public import PolynomialVisits.SquareTail
 public import PolynomialVisits.DivisorTest
 public import PolynomialVisits.LastThreshold
+public import PolynomialVisits.FrequencyExceptions
