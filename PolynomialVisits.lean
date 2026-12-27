@@ -319,3 +319,11 @@ public import PolynomialVisits.MomentComparison
 public import PolynomialVisits.BlockComparison
 public import PolynomialVisits.UniformMoment
 public import PolynomialVisits.BlockCentral
+public import PolynomialVisits.FourierTaylor
+public import PolynomialVisits.FourierBounds
+public import PolynomialVisits.FourierMethod
+public import PolynomialVisits.GammaPower
+public import PolynomialVisits.HalfGaussian
+public import PolynomialVisits.Empirical
+public import PolynomialVisits.PlanarScale
+public import PolynomialVisits.BlockLimits
