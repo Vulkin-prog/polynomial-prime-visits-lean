@@ -413,3 +413,4 @@ public import PolynomialVisits.PoolAssembly
 public import PolynomialVisits.SaddleLimit
 public import PolynomialVisits.UniformSaddle
 public import PolynomialVisits.ModerateWindows
+public import PolynomialVisits.Windows
