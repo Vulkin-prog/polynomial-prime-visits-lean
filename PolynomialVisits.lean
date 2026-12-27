@@ -414,3 +414,7 @@ public import PolynomialVisits.SaddleLimit
 public import PolynomialVisits.UniformSaddle
 public import PolynomialVisits.ModerateWindows
 public import PolynomialVisits.Windows
+public import PolynomialVisits.HitWindow
+public import PolynomialVisits.PathIncrements
+public import PolynomialVisits.FixedResponse
+public import PolynomialVisits.Curvature
