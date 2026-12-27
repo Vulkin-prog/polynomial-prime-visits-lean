@@ -355,3 +355,6 @@ public import PolynomialVisits.TerminalOperator
 public import PolynomialVisits.RecordRecursion
 public import PolynomialVisits.OneCurve
 public import PolynomialVisits.BlockGamma
+public import PolynomialVisits.Volterra
+public import PolynomialVisits.RecordSeries
+public import PolynomialVisits.SeriesSolution
