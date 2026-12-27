@@ -1,6 +1,6 @@
 name = "PolynomialVisits"
 version = "0.1.0"
-defaultTargets = ["PolynomialVisits"]
+defaultTargets = ["VisitsSolution"]
 
 [[require]]
 name = "mathlib"
@@ -9,4 +9,12 @@ rev = "v4.37.1"
 
 [[lean_lib]]
 name = "PolynomialVisits"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "VisitsChallenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "VisitsSolution"
 leanOptions = { autoImplicit = false }

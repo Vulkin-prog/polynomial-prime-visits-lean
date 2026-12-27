@@ -6,3 +6,9 @@ https://hexagonmath.org/2612.07396v1
 New Lean code is licensed under Apache-2.0.
 The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
 Dependencies retain their licenses and authorship.
+
+The audit scripts and the manual workflow adapt Apache-2.0 material from
+https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+The adjustments cover the module names, the statement map, the experiments,
+the intermediate statements and the list of dependencies.

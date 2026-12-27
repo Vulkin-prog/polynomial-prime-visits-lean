@@ -1,0 +1,102 @@
+version: v0.4
+project:
+  name: Local laws for large prime factors of polynomial values
+  description: >-
+    Count prime factors larger than X^exp(−t) in the values of shifted
+    separable polynomials, with or without multiplicity in each coordinate.
+    Sample one integer for each independent family, with an optional
+    prescription of the valuations at small primes. At admissible integer
+    times the sum of the relative entropies of the count laws with respect
+    to the product Poisson laws with their true means is bounded uniformly
+    in X. For surjective integer projections, two square estimates control
+    individual levels, including tests on the whole sample. The weighted
+    estimate has a sharp order in dimensions one and two. Visits to a
+    central target have a folded normal limit on the line and an exponential
+    limit in the plane. Square-root displacements give gamma laws with
+    independent limits for distinct displacements. The limiting joint law
+    of the visit measures for planar power curves has an explicit Laplace
+    functional. The small-prime sign obeys a joint estimate with the
+    large-prime count. Applications to Chowla for n²+1 are conditional.
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT, math.PR]
+  msc2020: [11N60, 11N64, 60F05]
+sources:
+  - title: Local laws for large prime factors of polynomial values
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25615310
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1–1.3, Corollary 1.4 and Sections 2–11.
+    license: CC-BY-4.0
+    note: >-
+      The proof uses a simultaneous coupling for all thresholds, local
+      estimates under exponential tilts and a moment argument for moving
+      targets. It enlarges the transform domain in Proposition 4.2, improves
+      the logarithmic loss in Proposition 8.1 and isolates a sufficient
+      signed large-divisor condition along a single set with divergent
+      reciprocal sum. The proof map records the exact statements.
+related_formalizations:
+  - id: https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+    relationship: other
+    note: >-
+      The local comparison scripts are adapted from this project.
+      There is no mathematical dependency on the bilinear estimates.
+  - id: https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+    relationship: other
+    note: >-
+      The dependency audit and preflight workflow are adapted from this
+      project. The proofs use Mathlib and the present library only.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization with one public
+        entry, reuse of available libraries and a record of changes.
+        The agent developed and checked proofs, adapted earlier checks
+        and prepared statements, documentation, tests and metadata.
+  notes: >-
+    The original paper discloses substantial assistance from OpenAI
+    language models in the research and exposition.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared quantifiers, ranges, dependence of constants
+    and normalizations with the first edition, checked the exported
+    types and definitions, and audited transitive proof dependencies.
+    Independent human review of the Lean proofs is not claimed.
+scope: >-
+  The 27 targets include all theorems, Corollary 1.4, Propositions 3.1,
+  4.2 and 8.1, the opening examples and conditional criteria, as well
+  as four supporting results needed by the definitions. The full Lean
+  library also proves Lemmas 2.1, 5.1, 6.1 and 6.2 and Proposition 7.1.
+  These five intermediate results have a separate axiom audit and are
+  not separate comparison targets. The permitted axioms are propext,
+  Classical.choice and Quot.sound.
+known_gaps:
+  - >-
+    Neither cancellation over the large divisors nor the one-sided
+    upper limit used in Corollary 1.4 is proved. In particular this
+    formalization does not establish Chowla for n²+1.
+  - >-
+    Uniform summability in the observation time gives control of
+    exceptional sets. It need not give a pointwise asymptotic at every
+    observation time. No such conclusion is claimed.
+  - >-
+    Historical discussion, alternative approaches and suggestions for
+    further work are outside the comparison.

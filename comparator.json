@@ -1,0 +1,38 @@
+{
+  "challenge_module": "VisitsChallenge",
+  "solution_module": "VisitsSolution",
+  "theorem_names": [
+    "Visits.Valuations.pi_mass",
+    "Visits.Valuations.actualMean_nonneg",
+    "Visits.Occupation.mass_borel",
+    "Visits.Occupation.mass_countable",
+    "Visits.Signs.opening",
+    "Visits.Signs.small_sign",
+    "Visits.Signs.chowla",
+    "Visits.Signs.chowla_on",
+    "Visits.Signs.chowla_divisors_on",
+    "Visits.Signs.chowla_divisors",
+    "Visits.Blocks.entropy",
+    "Visits.Blocks.one_coupling",
+    "Visits.Blocks.exponential_laws",
+    "Visits.Blocks.gaussian_tail",
+    "Visits.Blocks.windows",
+    "Visits.Blocks.stein_law",
+    "Visits.Blocks.short_windows",
+    "Visits.Blocks.local_laws",
+    "Visits.Blocks.optimality",
+    "Visits.Blocks.line_limit",
+    "Visits.Blocks.plane_limit",
+    "Visits.Blocks.line_moments",
+    "Visits.Blocks.plane_moments",
+    "Visits.Blocks.gamma_limit",
+    "Visits.Blocks.displaced_limit",
+    "Visits.Blocks.displaced_joint",
+    "Visits.Blocks.moving_visits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
