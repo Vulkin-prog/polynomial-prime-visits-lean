@@ -145,7 +145,25 @@ Write $r$ for the number of coordinates and $C$ for the single-prime upper bound
 
 ## §§3, 5 and 8 · One arithmetic sample on a translated grid
 
-**Uniform exceptional primes.** The product of nonzero pairwise resultants supplies one integer divisible by every prime where different polynomials have a common root. Its logarithm is bounded linearly in $L$, by expansion of the Sylvester determinant in the translation parameters. This gives both (exceptionalp) estimates. Any integer with the same covering property can replace the resultant. In particular primes where a single polynomial has multiple roots cause no additional error here.
+**Uniform exceptional primes.** The product of nonzero pairwise resultants supplies one integer divisible by every prime where different polynomials have a common root. Its logarithm is bounded linearly in $L$, by expansion of the Sylvester determinant in the translation parameters. This gives both (exceptionalp) estimates. Any positive integer divisible by all common-root primes can serve as a carrier. Bounds involving its logarithm require the corresponding size estimate. In particular primes where a single polynomial has multiple roots cause no additional error here.
+
+**Admissible times in Theorems 1.1 and 7.2.** In each family, a
+[carrier](../PolynomialVisits/BadCarrier.lean) is a positive integer $d$
+divisible by every prime at which two distinct shifted polynomials have a
+common root. The test in the library and both comparison modules now
+quantifies only over primes. An earlier definition tested composite
+moduli as well. Removing that restriction lets one count a prime once,
+irrespective of its multiplicity in a resultant. At time $t$ with
+$z_t<L^2$, each family must admit such a $d$ with $\log d\le A$. At
+$z_t\ge L^2$ this extra condition drops out. A bounded nonzero resultant
+product still suffices for the entire grid, as in the paper.
+
+The local coupling, the smoothing estimate and the exponential remainder
+use separation only at a prime. Each proof supplies primality explicitly.
+For two translates $X$ and $X+p^k$ with $p$ prime and $k\ge1$, the test
+reduces to $d>0$ and $p\mid d$. The [Lean check](../scripts/PrimeCarrier.lean)
+also proves the exact time condition for the shift $4$, where the least
+carrier is $2$ even though a common root exists modulo $4$.
 
 **Simultaneous counting conventions.** The estimate (shifterr) bounds the probability that *some* coordinatewise choice of $\omega$ or $\Omega$ fails, with no union factor depending on the number of choices. Each convention uses its own single displacement for the whole grid. Its law satisfies (shiftlaw). The displacement can depend on the Poisson process. Disjoint families of prime bands carry jointly independent vector increments, even for empty bands. The proof sums two geometric series, one from each end of the grid. It allows arbitrary subsets of a translated grid.
 

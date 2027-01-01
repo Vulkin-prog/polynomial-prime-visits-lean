@@ -72,7 +72,7 @@ theorem WithCounts.issues_total (H : RootLimit P C) (h : T ⊆ W)
       exact ((G.sites q).exceptional H hp).trans
         (by rw [div_eq_mul_inv]; exact le_add_of_nonneg_left (by positivity))
     rw [ite_eq_right hq,add_zero,←div_eq_mul_one_div]
-    exact (G.sites q).regular H hp (hd.2 _ hq)
+    exact (G.sites q).regular H hp (hd.2 _ hp hq)
   refine (G.issues H h F he).trans ?_
   unfold F
   rw [←mul_sum,sum_add_distrib,←sum_filter,add_div]

@@ -10,13 +10,17 @@ project:
     to the product Poisson laws with their true means is bounded uniformly
     in X. For surjective integer projections, two square estimates control
     individual levels, including tests on the whole sample. The weighted
-    estimate has a sharp order in dimensions one and two. Visits to a
-    central target have a folded normal limit on the line and an exponential
-    limit in the plane. Square-root displacements give gamma laws with
-    independent limits for distinct displacements. The limiting joint law
-    of the visit measures for planar power curves has an explicit Laplace
-    functional. The small-prime sign obeys a joint estimate with the
-    large-prime count. Applications to Chowla for n²+1 are conditional.
+    estimate has a sharp order in dimensions one and two. We compare
+    exponential moments on admissible compact sets of tilts, bound
+    individual lattice probabilities from the Gaussian to the exponential
+    tail regime and give saddle-point estimates for moderate deviations.
+    Visits to a central target have a folded normal limit on the line
+    and an exponential limit in the plane. Square-root displacements
+    give gamma laws with independent limits for distinct displacements.
+    The limiting joint law of the visit measures for planar power curves
+    has an explicit Laplace functional. The small-prime sign obeys a
+    joint estimate with the large-prime count. Applications to Chowla
+    for n²+1 are conditional.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog

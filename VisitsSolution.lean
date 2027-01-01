@@ -225,8 +225,8 @@ structure WithCounts (R : Matched P s E W) where
 /-- Shift the argument. -/ def translated (P : ι → ℤ[X]) (s : ι → ℤ) (i : ι) := taylor (s i) (P i)
 /-- Pairwise coprimality after shifting. -/ def RelativelyPrime (P : ι → ℤ[X]) (s : ι → ℤ) := Pairwise (fun i j ↦
   IsCoprime ((translated P s i).map (Int.castRingHom ℚ)) ((translated P s j).map (Int.castRingHom ℚ)))
-/-- Multiple of every exceptional prime. -/
-def Carrier (P : ι → ℤ[X]) (s : ι → ℤ) (d : ℕ) := d ≠ 0 ∧ ∀ p : ℕ, ¬p ∣ d → separated P s p
+/-- Nonzero multiple of every common-root prime. No composite test is imposed. -/
+def Carrier (P : ι → ℤ[X]) (s : ι → ℤ) (d : ℕ) := d ≠ 0 ∧ ∀ p : ℕ, p.Prime → ¬p ∣ d → separated P s p
 /-- Choose multiplicity or a single hit. -/ def count (m : Bool) (x : ℕ) := if m then x else min x 1
 /-- Local count vector. -/ def score {ι : Type*} (m : ι → Bool) (_ : ℕ) (u : ι → ℕ) (i : ι) : ℤ := count (m i) (u i)
 /-- Geometric series of ratio exp(−c). -/ def expSeries (c : ℝ) := (1 - exp (-c))⁻¹

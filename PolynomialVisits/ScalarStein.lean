@@ -138,7 +138,7 @@ theorem dyadic_differences {P : ℤ[X]} (hP : Regular P) : ∃ Q R : ℝ, ∀ᶠ
   filter_upwards [h,eventually_time T,tendsto_log_atTop.eventually hc,eventually_gt_atTop 0]
     with x hx ht hu h0
   have hd : Carrier (singlePoly P) (shiftsAt x) 1 :=
-    ⟨one_ne_zero,fun _ _ _ _ _ _ _ ↦ Subsingleton.elim ..⟩
+    ⟨one_ne_zero,fun _ _ _ _ i j _ _ ↦ Subsingleton.elim i j⟩
   have hh := hu hx.1 ht.1 le_rfl zero_le_one (by simpa using ht.2 :
     (⌊log (log x)⌋₊:ℝ)+0 ≤ lastTime x) (show indices x ⊆ Icc 1 ⌊log (log x)⌋₊ from Subset.rfl)
     (fun _ _ ↦ Or.inr ⟨1,hd,by simp⟩) (fun _ ↦ true)

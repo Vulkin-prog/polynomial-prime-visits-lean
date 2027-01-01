@@ -3,6 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 scripts/check_surface.py
 lake build VisitsSolution VisitsChallenge
+lake env lean -DautoImplicit=false scripts/PrimeCarrier.lean
 lake env lean --run scripts/Constants.lean
 check_axioms() {
   lake env lean "$1" | awk -v expected="$(grep -c '^#print axioms ' "$1")" '

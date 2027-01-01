@@ -25,14 +25,15 @@ variable {t r x : ℝ} {D : Type*} [AddCommGroup D]
 variable {x₀ : ℕ × (W → ι → ℕ)}
 variable {i j : ι}
 
+/-- A nonzero multiple of every prime at which two distinct coordinates share a root. -/
 def Carrier (P : ι → ℤ[X]) (s : ι → ℤ) (d : ℕ) :=
-  d ≠ 0 ∧ ∀ p : ℕ, ¬p ∣ d → separated P s p
+  d ≠ 0 ∧ ∀ p : ℕ, p.Prime → ¬p ∣ d → separated P s p
 
 section
 variable [o : LinearOrder ι]
 theorem RelativelyPrime.carrier (h : RelativelyPrime P s) (hP : Family P) :
     Carrier P s (resultProduct P s).natAbs :=
-  ⟨Int.natAbs_ne_zero.mpr h.nonzero,fun _ hp ↦ separated_of_not_dvd hP hp⟩
+  ⟨Int.natAbs_ne_zero.mpr h.nonzero,fun _ _ hp ↦ separated_of_not_dvd hP hp⟩
 
 include o in
 theorem polynomial_carrier (hP : Family P) (hC : 0 ≤ C) :

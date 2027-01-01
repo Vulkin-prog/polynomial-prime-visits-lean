@@ -117,7 +117,7 @@ theorem nontrivial_danger (he : exactMass P s p u ≠ 0)
       (mul_nonneg (by positivity) (flag_bounds _).1))
   have hb : p ∣ d := by
     by_contra hb
-    obtain ⟨i,hi⟩ := single_support (hd.2 p hb) he (by omega) hp₁
+    obtain ⟨i,hi⟩ := single_support (hd.2 p hp₁ hb) he (by omega) hp₁
     exact hn i hi
   simp [danger,flag,hb,hx,hh]
 

@@ -65,7 +65,7 @@ theorem RootLimit.common_part (H : RootLimit P C) (hp : p.Prime)
     exact (H.hit_le hp s i).trans (le_add_of_nonneg_left
       (add_nonneg (commonPart_nonneg hp ..) (by unfold primeLoss; positivity)))
   rw [ite_eq_right hh,mul_zero,add_zero]
-  linarith [H.regular_part hp (hd.2 p hh) i]
+  linarith [H.regular_part hp (hd.2 p hp hh) i]
 
 omit [Fintype ι] in
 theorem intensity_sum (P : ι → ℤ[X]) (T : Finset ℕ) (i : ι) :

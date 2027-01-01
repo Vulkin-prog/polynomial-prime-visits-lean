@@ -10,6 +10,12 @@ All 16 numbered results have Lean proofs, as do the opening examples and applica
 
 Theorems 1.1–1.3 and Corollary 1.4 address entropy, local estimates and limits for visits to moving levels. The proof map identifies the arithmetic statements and the intermediate results for §§2–11. The changes document records stronger bounds, including the shorter logarithmic factor in Proposition 8.1.
 
+For the entropy and Stein bounds, a time with cutoff below $L^2$ is
+admissible if each family has a positive integer $d$ with $\log d\le A$
+divisible by all its common-root primes. A single factor of each such prime suffices.
+At or above $L^2$ there is no carrier restriction. See the
+[prime power check](scripts/PrimeCarrier.lean).
+
 [Comparison file](VisitsChallenge.lean) · [Proofs](VisitsSolution.lean) · [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
 ## Build
@@ -27,7 +33,8 @@ objects and proves all 27 statements without importing the comparison file.
 The proof library imports no arithmetic project outside Mathlib.
 
 The local script checks the statement texts and the elaborated declarations, runs the
-two axiom audits and traces transitive dependencies. Four lemmas and Proposition 7.1
+prime power check and two axiom audits, and traces transitive dependencies.
+Four lemmas and Proposition 7.1
 are checked separately from the direct comparison. The conditional implications retain
 their hypotheses in both modules. Run `lake comparator` under its supported Linux
 sandbox for an independent comparison of the exported proofs.
